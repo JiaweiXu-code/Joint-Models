@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T18:58:26.857397Z",
+  "_captured_run_id": "r_ccc580cb3e4b43be95c41d22e84df3ac",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.NORE_JMEST1 has 30 observations and 2 variables.",
+    "NOTE: The data set WORK.NORE_JMEST has 30 observations and 3 variables.",
+    "NOTE: The data set PRO.NORE_POWERJM has 1 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

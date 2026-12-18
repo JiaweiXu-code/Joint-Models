@@ -1,0 +1,55 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          libname pro ".";
+NOTE: Libref PRO was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_ccc580cb3e4b43be95c41d22e84df3ac
+5
+6          data nore_jmest1;
+7          input estimate StandardError;
+8          datalines;
+39         ;
+40         run;
+
+NOTE: The data set WORK.NORE_JMEST1 has 30 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
+42         data nore_jmest;
+43         set nore_jmest1;
+44         order = ceil(_n_/4000);
+45         run;
+
+NOTE: There were 30 observations read from the data set WORK.NORE_JMEST1.
+NOTE: The data set WORK.NORE_JMEST has 30 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+46
+47            data pro.nore_powerJM;
+48             set nore_jmEst;
+49             by order;
+50
+51         	retain power;
+52         	if first.order then power = 0;
+53         	power+(cdf('normal',-estimate/StandardError)>0.95);
+54
+55         	if last.order;
+56              power=power/4000;
+57            run;
+
+NOTE: There were 30 observations read from the data set WORK.NORE_JMEST.
+NOTE: The data set PRO.NORE_POWERJM has 1 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+58

@@ -1,0 +1,80 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          libname pro ".";
+NOTE: Libref PRO was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_762f45fe092645e98c8b07d362c7d650
+5
+6          data logall1;
+7          input ID measure time trt toltime nodegrp sim t sr r0 censorship;
+8          datalines;
+89         ;
+90         run;
+
+NOTE: The data set WORK.LOGALL1 has 80 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+91
+92         %let m = 1;
+93         %let t = 1;
+94
+95         proc sort data=logall&m.;
+96         by sim id;
+97         run;
+NOTE: There were 80 observations read from the data set WORK.LOGALL1.
+NOTE: The data set WORK.LOGALL1 has 80 observations and 11 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+98
+99
+100        data lsurv&t.;
+101        set logall&m.;
+102        by sim id;
+103        if first.id then output;
+104        keep sim id t censorship trt nodegrp;
+105        run;
+
+NOTE: There were 80 observations read from the data set WORK.LOGALL1.
+NOTE: The data set WORK.LSURV1 has 80 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+106
+107
+108        ods output  HomTests=lrank&t.;
+109        proc lifetest data = lsurv&t.;
+110        by sim;
+111        time t*censorship(0);
+112        strata trt / test=logrank;
+113        run;
+NOTE: PROCEDURE LIFETEST used (Total process time):
+      real time           1.08 seconds
+      cpu time            1.06 seconds
+      
+
+114        data logrank&t.;
+115        set lrank&t. end=last;
+116        retain power 0;
+117        power+(.<probChiSq<0.05);
+118        if last;
+119        power=power/_n_;
+120        run;
+
+NOTE: There were 8 observations read from the data set WORK.LRANK1.
+NOTE: The data set WORK.LOGRANK1 has 1 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+121

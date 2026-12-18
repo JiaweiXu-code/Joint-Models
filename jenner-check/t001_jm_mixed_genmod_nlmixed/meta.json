@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_jm_mixed_genmod_nlmixed",
+  "source_file": "MainResults-Figures2&3/JM.sas",
+  "source_blob_sha": "92947caf6bdff9deb4c7ffa6a2017912081f49da",
+  "source_commit": "ff04ddf41ed691b44be3cd053ebddbc88722c0de",
+  "notes": "Joint model pipeline: PROC MIXED longitudinal fit, piecewise-exponential PROC GENMOD, then PROC NLMIXED joint likelihood. Data: 11 mock subjects x 9 visits as inline datalines in place of the cluster infile; libname lib pointed at \".\"; sysparm set to 1 in autoexec. Analysis steps unchanged."
+}

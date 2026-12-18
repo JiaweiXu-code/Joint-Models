@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_logrank_lifetest",
+  "source_file": "logrank.sas",
+  "source_blob_sha": "44df27a9bc97d621d61716150a1e49e07e2ec182",
+  "source_commit": "ff04ddf41ed691b44be3cd053ebddbc88722c0de",
+  "notes": "Per-simulation log-rank power: the lsurv/PROC LIFETEST/logrank data steps from the %pend macro body, run once (m=1, t=1) on 8 mock simulations of 10 subjects as inline datalines instead of the data*.csv files. Analysis steps unchanged."
+}
