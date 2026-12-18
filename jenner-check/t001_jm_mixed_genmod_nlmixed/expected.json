@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-18T18:58:26.856611Z",
+  "_captured_run_id": "r_381b61c2b54a4703b015a5d28ca630c1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set LIB.JMPARMEST1 has 21 observations and 11 variables.",
+    "NOTE: The data set LIB.JMEST1 has 1 observations and 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_power_jm",
+  "source_file": "power.sas",
+  "source_blob_sha": "d3148d2cf01096a2664917dea8a9e8c9dd1eb8eb",
+  "source_commit": "ff04ddf41ed691b44be3cd053ebddbc88722c0de",
+  "notes": "Power calculation from JM estimates: the order/power data steps run on 30 mock estimate/StandardError rows as inline datalines in place of the cluster libname reads; libname pro pointed at \".\". Analysis steps unchanged."
+}

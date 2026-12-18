@@ -1,0 +1,771 @@
+                                                   The Jenner System               18:58 Friday, December 18, 2026     1
+
+
+------------------------------------------------------- sim=1 --------------------------------------------------------
+                                                 The LIFETEST Procedure
+
+
+                                                   Stratum 1: trt = 0
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.05900              0.8000    0.2000                   0.1789              1            4
+               0.65600  *                .         .                        .              1            3
+               1.56900              0.5333    0.4667                   0.2483              2            2
+               3.17100  *                .         .                        .              2            1
+               4.62300                   0    1.0000                        .              3            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         4.62300  LOGLOG           0.05900            .
+                                    50         4.62300  LOGLOG           0.05900            .
+                                    25         1.56900  LOGLOG           0.05900            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 2.89580         1.12552
+
+                                                   Stratum 2: trt = 1
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.03800              0.8000    0.2000                   0.1789              1            4
+               1.80900              0.6000    0.4000                   0.2191              2            3
+               2.78600  *                .         .                        .              2            2
+               3.84800  *                .         .                        .              2            1
+               8.20300                   0    1.0000                        .              3            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         8.20300  LOGLOG           0.03800            .
+                                    50         8.20300  LOGLOG           0.03800            .
+                                    25         1.80900  LOGLOG           0.03800            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 5.29120         1.97723
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  trt          Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  0                5         3         2             40.00
+                                  2  1                5         3         2             40.00
+                              Total                  10         6         4             40.00
+
+                                                    Rank Statistics  
+
+                                                   trt       Log-Rank
+                                                   --------  --------
+                                                   0           0.6825
+                                                   1          -0.6825
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     trt              0         1
+                                     --------  --------  --------
+                                     0           1.2140   -1.2140
+                                     1          -1.2140    1.2140
+
+                                             Test of Equality over Strata          
+
+                                    Test      Chi-Square        DF  Pr > Chi-Square
+                                    --------  ----------  --------  ---------------
+                                    Log-Rank      0.3837         1           0.5356
+
+
+
+                                                   The Jenner System               18:58 Friday, December 18, 2026     2
+
+------------------------------------------------------- sim=2 --------------------------------------------------------
+                                                 The LIFETEST Procedure
+
+
+                                                   Stratum 1: trt = 0
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.00400  *                .         .                        .              0            4
+               1.55000              0.7500    0.2500                   0.2165              1            3
+               2.34700  *                .         .                        .              1            2
+               3.19100              0.3750    0.6250                   0.2864              2            1
+               8.08200  *                .         .                        .              2            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75               .  LOGLOG           1.55000            .
+                                    50         3.19100  LOGLOG           1.55000            .
+                                    25         2.37050  LOGLOG           1.55000            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 2.78075         0.50245
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+                                                   Stratum 2: trt = 1
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.65500  *                .         .                        .              0            4
+               0.67200              0.7500    0.2500                   0.2165              1            3
+               0.97600  *                .         .                        .              1            2
+               2.74500              0.3750    0.6250                   0.2864              2            1
+               4.14600                   0    1.0000                        .              3            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         4.14600  LOGLOG           0.67200            .
+                                    50         2.74500  LOGLOG           0.67200            .
+                                    25         1.70850  LOGLOG           0.67200            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 2.75213         0.86480
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  trt          Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  0                5         2         3             60.00
+                                  2  1                5         3         2             40.00
+                              Total                  10         5         5             50.00
+
+                                                    Rank Statistics  
+
+                                                   trt       Log-Rank
+                                                   --------  --------
+                                                   0          -0.8333
+                                                   1           0.8333
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     trt              0         1
+                                     --------  --------  --------
+                                     0           1.1944   -1.1944
+                                     1          -1.1944    1.1944
+
+                                             Test of Equality over Strata          
+
+                                    Test      Chi-Square        DF  Pr > Chi-Square
+                                    --------  ----------  --------  ---------------
+                                    Log-Rank      0.5814         1           0.4458
+
+
+
+                                                   The Jenner System               18:58 Friday, December 18, 2026     3
+
+------------------------------------------------------- sim=3 --------------------------------------------------------
+                                                 The LIFETEST Procedure
+
+
+                                                   Stratum 1: trt = 0
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.71700              0.8000    0.2000                   0.1789              1            4
+               0.75900              0.6000    0.4000                   0.2191              2            3
+               0.82500              0.4000    0.6000                   0.2191              3            2
+               0.89600              0.2000    0.8000                   0.1789              4            1
+               7.38600                   0    1.0000                        .              5            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         0.89600  LOGLOG           0.71700            .
+                                    50         0.82500  LOGLOG           0.71700            .
+                                    25         0.75900  LOGLOG           0.71700      0.89600
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 2.11660         1.31770
+
+                                                   Stratum 2: trt = 1
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.01000              0.8000    0.2000                   0.1789              1            4
+               0.45000              0.6000    0.4000                   0.2191              2            3
+               3.48500              0.4000    0.6000                   0.2191              3            2
+               4.87600              0.2000    0.8000                   0.1789              4            1
+               6.40500                   0    1.0000                        .              5            0
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         4.87600  LOGLOG           0.01000            .
+                                    50         3.48500  LOGLOG           0.01000            .
+                                    25         0.45000  LOGLOG           0.01000      4.87600
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 3.04520         1.24058
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  trt          Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  0                5         5         0              0.00
+                                  2  1                5         5         0              0.00
+                              Total                  10        10         0              0.00
+
+                                                    Rank Statistics  
+
+                                                   trt       Log-Rank
+                                                   --------  --------
+                                                   0          -0.2353
+                                                   1           0.2353
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     trt              0         1
+                                     --------  --------  --------
+                                     0           2.1259   -2.1259
+                                     1          -2.1259    2.1259
+
+                                             Test of Equality over Strata          
+
+                                    Test      Chi-Square        DF  Pr > Chi-Square
+                                    --------  ----------  --------  ---------------
+                                    Log-Rank      0.0260         1           0.8718
+
+
+
+                                                   The Jenner System               18:58 Friday, December 18, 2026     4
+
+------------------------------------------------------- sim=4 --------------------------------------------------------
+                                                 The LIFETEST Procedure
+
+
+                                                   Stratum 1: trt = 0
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.01800              0.8000    0.2000                   0.1789              1            4
+               0.03600  *                .         .                        .              1            3
+               0.22900  *                .         .                        .              1            2
+               0.43800  *                .         .                        .              1            1
+               0.84400                   0    1.0000                        .              2            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         0.84400  LOGLOG           0.01800            .
+                                    50         0.84400  LOGLOG           0.01800            .
+                                    25         0.84400  LOGLOG           0.01800            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 0.67880         0.20896
+
+                                                   Stratum 2: trt = 1
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.57000  *                .         .                        .              0            4
+               1.30300              0.7500    0.2500                   0.2165              1            3
+               2.12500  *                .         .                        .              1            2
+               3.95800  *                .         .                        .              1            1
+               7.58400  *                .         .                        .              1            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75               .  LOGLOG           1.30300            .
+                                    50               .  LOGLOG           1.30300            .
+                                    25               .  LOGLOG           1.30300            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 1.30300               .
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  trt          Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  0                5         2         3             60.00
+                                  2  1                5         1         4             80.00
+                              Total                  10         3         7             70.00
+
+                                                    Rank Statistics  
+
+                                                   trt       Log-Rank
+                                                   --------  --------
+                                                   0           1.3000
+                                                   1          -1.3000
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     trt              0         1
+                                     --------  --------  --------
+                                     0           0.4100   -0.4100
+                                     1          -0.4100    0.4100
+
+                                             Test of Equality over Strata          
+
+                                    Test      Chi-Square        DF  Pr > Chi-Square
+                                    --------  ----------  --------  ---------------
+                                    Log-Rank      4.1220         1           0.0423
+
+
+
+                                                   The Jenner System               18:58 Friday, December 18, 2026     5
+
+------------------------------------------------------- sim=5 --------------------------------------------------------
+                                                 The LIFETEST Procedure
+
+
+                                                   Stratum 1: trt = 0
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.07500  *                .         .                        .              0            4
+               0.16300              0.7500    0.2500                   0.2165              1            3
+               0.35200              0.5000    0.5000                   0.2500              2            2
+               1.57600              0.2500    0.7500                   0.2165              3            1
+               1.88700  *                .         .                        .              3            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75               .  LOGLOG           0.16300            .
+                                    50         0.96400  LOGLOG           0.16300            .
+                                    25         0.25750  LOGLOG           0.16300      1.57600
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 0.91675         0.40578
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+                                                   Stratum 2: trt = 1
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.27300              0.8000    0.2000                   0.1789              1            4
+               1.08800              0.6000    0.4000                   0.2191              2            3
+               1.18700  *                .         .                        .              2            2
+               3.33900  *                .         .                        .              2            1
+               4.55900  *                .         .                        .              2            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75               .  LOGLOG           0.27300            .
+                                    50               .  LOGLOG           0.27300            .
+                                    25         1.08800  LOGLOG           0.27300            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 0.92500         0.20618
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  trt          Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  0                5         3         2             40.00
+                                  2  1                5         2         3             60.00
+                              Total                  10         5         5             50.00
+
+                                                    Rank Statistics  
+
+                                                   trt       Log-Rank
+                                                   --------  --------
+                                                   0           0.9187
+                                                   1          -0.9187
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     trt              0         1
+                                     --------  --------  --------
+                                     0           1.1984   -1.1984
+                                     1          -1.1984    1.1984
+
+                                             Test of Equality over Strata          
+
+                                    Test      Chi-Square        DF  Pr > Chi-Square
+                                    --------  ----------  --------  ---------------
+                                    Log-Rank      0.7042         1           0.4014
+
+
+
+                                                   The Jenner System               18:58 Friday, December 18, 2026     6
+
+------------------------------------------------------- sim=6 --------------------------------------------------------
+                                                 The LIFETEST Procedure
+
+
+                                                   Stratum 1: trt = 0
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+                0.0000              1.0000         0                        0              0            5
+                0.0670              0.8000    0.2000                   0.1789              1            4
+                0.2260              0.6000    0.4000                   0.2191              2            3
+                1.0410              0.4000    0.6000                   0.2191              3            2
+                1.2160              0.2000    0.8000                   0.1789              4            1
+                2.6310  *                .         .                        .              4            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75          1.2160  LOGLOG            0.0670            .
+                                    50          1.0410  LOGLOG            0.0670            .
+                                    25          0.2260  LOGLOG            0.0670       1.2160
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                  0.7532          0.2592
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+                                                   Stratum 2: trt = 1
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+                0.0000              1.0000         0                        0              0            5
+                0.1640  *                .         .                        .              0            4
+                2.5750  *                .         .                        .              0            3
+                2.8440  *                .         .                        .              0            2
+                5.2080              0.5000    0.5000                   0.3536              1            1
+               12.3430                   0    1.0000                        .              2            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         12.3430  LOGLOG            5.2080            .
+                                    50          8.7755  LOGLOG            5.2080            .
+                                    25          5.2080  LOGLOG            5.2080            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                  8.7755          3.5675
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  trt          Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  0                5         4         1             20.00
+                                  2  1                5         2         3             60.00
+                              Total                  10         6         4             40.00
+
+                                                    Rank Statistics  
+
+                                                   trt       Log-Rank
+                                                   --------  --------
+                                                   0           2.2381
+                                                   1          -2.2381
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     trt              0         1
+                                     --------  --------  --------
+                                     0           0.9671   -0.9671
+                                     1          -0.9671    0.9671
+
+                                             Test of Equality over Strata          
+
+                                    Test      Chi-Square        DF  Pr > Chi-Square
+                                    --------  ----------  --------  ---------------
+                                    Log-Rank      5.1794         1           0.0229
+
+
+
+                                                   The Jenner System               18:58 Friday, December 18, 2026     7
+
+------------------------------------------------------- sim=7 --------------------------------------------------------
+                                                 The LIFETEST Procedure
+
+
+                                                   Stratum 1: trt = 0
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+                0.0000              1.0000         0                        0              0            5
+                0.6990              0.8000    0.2000                   0.1789              1            4
+                0.9460  *                .         .                        .              1            3
+                1.3040              0.5333    0.4667                   0.2483              2            2
+                1.3840              0.2667    0.7333                   0.2257              3            1
+                7.4600                   0    1.0000                        .              4            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75          7.4600  LOGLOG            0.6990            .
+                                    50          1.3840  LOGLOG            0.6990            .
+                                    25          1.3040  LOGLOG            0.6990       1.3840
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                  2.8459          1.6346
+
+                                                   Stratum 2: trt = 1
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+                0.0000              1.0000         0                        0              0            5
+                0.4620  *                .         .                        .              0            4
+                1.4780              0.7500    0.2500                   0.2165              1            3
+                1.9140  *                .         .                        .              1            2
+                9.1840              0.3750    0.6250                   0.2864              2            1
+               20.7550  *                .         .                        .              2            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75               .  LOGLOG            1.4780            .
+                                    50          9.1840  LOGLOG            1.4780            .
+                                    25          5.3310  LOGLOG            1.4780            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                  7.2575          2.3595
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  trt          Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  0                5         4         1             20.00
+                                  2  1                5         2         3             60.00
+                              Total                  10         6         4             40.00
+
+                                                    Rank Statistics  
+
+                                                   trt       Log-Rank
+                                                   --------  --------
+                                                   0           2.1492
+                                                   1          -2.1492
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     trt              0         1
+                                     --------  --------  --------
+                                     0           1.0963   -1.0963
+                                     1          -1.0963    1.0963
+
+                                             Test of Equality over Strata          
+
+                                    Test      Chi-Square        DF  Pr > Chi-Square
+                                    --------  ----------  --------  ---------------
+                                    Log-Rank      4.2135         1           0.0401
+
+
+
+                                                   The Jenner System               18:58 Friday, December 18, 2026     8
+
+------------------------------------------------------- sim=8 --------------------------------------------------------
+                                                 The LIFETEST Procedure
+
+
+                                                   Stratum 1: trt = 0
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.90300  *                .         .                        .              0            4
+               2.09800              0.7500    0.2500                   0.2165              1            3
+               2.93700              0.5000    0.5000                   0.2500              2            2
+               2.98200              0.2500    0.7500                   0.2165              3            1
+               3.04700  *                .         .                        .              3            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75               .  LOGLOG           2.09800            .
+                                    50         2.95950  LOGLOG           2.09800            .
+                                    25         2.51750  LOGLOG           2.09800      2.98200
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 2.74975         0.23070
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+                                                   Stratum 2: trt = 1
+
+
+                                           Product-Limit Survival Estimates                              
+
+                     t            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+              --------  --------  --------  --------  -----------------------  -------------  -----------
+               0.00000              1.0000         0                        0              0            5
+               0.26700              0.8000    0.2000                   0.1789              1            4
+               0.94200              0.6000    0.4000                   0.2191              2            3
+               0.99400  *                .         .                        .              2            2
+               1.28100  *                .         .                        .              2            1
+               3.11600  *                .         .                        .              2            0
+
+                               NOTE: The marked survival times are censored observations.
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75               .  LOGLOG           0.26700            .
+                                    50               .  LOGLOG           0.26700            .
+                                    25         0.94200  LOGLOG           0.26700            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 0.80700         0.17076
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  trt          Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  0                5         3         2             40.00
+                                  2  1                5         2         3             60.00
+                              Total                  10         5         5             50.00
+
+                                                    Rank Statistics  
+
+                                                   trt       Log-Rank
+                                                   --------  --------
+                                                   0          -0.2167
+                                                   1           0.2167
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     trt              0         1
+                                     --------  --------  --------
+                                     0           1.0697   -1.0697
+                                     1          -1.0697    1.0697
+
+                                             Test of Equality over Strata          
+
+                                    Test      Chi-Square        DF  Pr > Chi-Square
+                                    --------  ----------  --------  ---------------
+                                    Log-Rank      0.0439         1           0.8341
+
